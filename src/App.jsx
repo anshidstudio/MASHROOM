@@ -5,6 +5,7 @@ import Service from './pages/Service'
 import Details from './pages/Details'
 import About from './pages/About'
 import Customers from './pages/Customers'
+import Customer from './pages/Customer'
 
 
 export const App = () => {
@@ -15,6 +16,7 @@ export const App = () => {
       <Service/>
       <Details/>
       <Customers/>
+      <Customer/>
       <About/>
     </div>
   )

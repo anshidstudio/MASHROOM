@@ -56,12 +56,8 @@ const Customers = () => {
               ❝
             </span>
 
-            <p className="text-sm leading-7 mt-2">
-              Mushrooms are edible fungus that can
-              provide several important nutrients.
-              The many kinds of mushroom have varying
-              compositions and nutritional profiles.
-            </p>
+            <p className=' text-sm leading-6 '>Mushrooms are edible fungus that can provide several important nutrients. The many kinds of mushroom have varying compositions and nutritional profiles.</p>
+              
 
             <div className="border-t border-gray-300 mt-6 pt-5 flex justify-between items-center">
 
@@ -76,9 +72,7 @@ const Customers = () => {
                   <h3 className="font-semibold">
                     {review.name}
                   </h3>
-                  <p className="text-xs text-gray-500">
-                    CEO of Creative Hub
-                  </p>
+                  <p className='text-[11px] text-gray-500'>ceo of creative hub</p>
                 </div>
               </div>
 
